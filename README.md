@@ -4,9 +4,9 @@ Optimizador de Windows 10 y 11 para gaming.
 
 ## Descargar
 
-**[Descargar el instalador de Wopss (última versión)](https://github.com/keliyo/wopss-releases/releases/latest/download/Wopss-Setup.exe)**
+**[Descargar el instalador de Wopss (última versión)](https://github.com/keliyo/wopss-releases/releases/latest/download/Wopss-Installer.exe)**
 
-Abre `Wopss-Setup.exe` y pulsa **Instalar**. Wopss queda en Archivos de programa, con acceso directo en el escritorio y en el menú Inicio.
+Abre `Wopss-Installer.exe` y pulsa **Instalar**. Wopss queda en Archivos de programa, con acceso directo en el escritorio y en el menú Inicio.
 
 Windows puede avisar con "Windows protegió su PC" porque el instalador no lleva certificado de firma de código: pulsa **Más información** y **Ejecutar de todas formas**.
 
